@@ -184,4 +184,24 @@ export default defineSchema({
       v.literal("spam"),
     ),
   }).index("by_topicId_createdAtTs", ["topicId", "createdAtTs"]),
+  // Comic-strip series — vertical scrolling panels, one row per episode
+  comicEpisodes: defineTable({
+    title: v.string(),
+    episodeNumber: v.number(),
+    summary: v.optional(v.string()),
+    coverImageUrl: v.optional(v.string()),
+    panels: v.array(
+      v.object({
+        imageUrl: v.string(),
+        caption: v.optional(v.string()),
+      }),
+    ),
+    published: v.boolean(),
+    publishedAt: v.string(),
+    publishedAtTs: v.number(),
+    createdAt: v.string(),
+    updatedAt: v.string(),
+  })
+    .index("by_episodeNumber", ["episodeNumber"])
+    .index("by_published_publishedAtTs", ["published", "publishedAtTs"]),
 });
