@@ -91,6 +91,12 @@ public/gallery/     photo-1.jpg … photo-N.jpg — referenced explicitly in
 - **Books** (`/books`) — her Telugu translation of *Kriya Yoga Darsanam*,
   with a CSS-3D rotating cover.
 - **Daily Dose** — quote banner on the homepage, rotates every 4 days.
+- **YouTube** — channel "One Moment Inward" (Telugu spiritual). Embedded via its
+  uploads playlist on `/watch` and the homepage; config + subscriber label in
+  `youtubeChannel` in `src/lib/site-data.ts` (numbers are updated by hand).
+- **ElevenLabs** — her professional voice clone "Sudha-Devarakonda"
+  (voice id `AfGQOwNTk8JotVVaad3o`) is in the Voice Library and earns payouts.
+  Shown on the homepage via `elevenLabsVoice`. Do NOT publish payout amounts.
 - **Tillu** — in-house AI assistant in the admin area (Gemini-backed).
 
 ---

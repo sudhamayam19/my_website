@@ -15,15 +15,8 @@ export async function getHomeNav(options?: NavOptions): Promise<NavItem[]> {
     { label: "Home", href: "/" },
     { label: "About", href: "/about" },
   ];
-  if (options?.includeJourney) {
-    items.push({ label: "Journey", href: "/#journey" });
-  }
-  if (options?.includeMedia) {
-    items.push({ label: "Media", href: "/#media" });
-  }
   items.push({ label: "Press", href: "/media" });
   items.push({ label: "Books", href: "/books" });
-  items.push({ label: "Story", href: "/story" });
   items.push({ label: "Gallery", href: "/gallery" });
   if (options?.includeBlog ?? true) {
     items.push({ label: "Blog", href: "/blog" });
@@ -31,6 +24,7 @@ export async function getHomeNav(options?: NavOptions): Promise<NavItem[]> {
   if (options?.includePodcasts ?? true) {
     items.push({ label: "Podcasts", href: "/podcasts" });
   }
+  items.push({ label: "Watch", href: "/watch" });
   items.push({ label: "Discussions", href: "/discussions" });
   items.push({ label: "Contact", href: "/contact" });
   if (showAdmin) {

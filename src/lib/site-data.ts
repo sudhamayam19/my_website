@@ -135,7 +135,7 @@ export const timelineEvents: TimelineEvent[] = [
     year: "Today",
     title: "Building Across Platforms",
     description:
-      "Publishing blogs, audio, and videos while preparing a scalable content workflow.",
+      "Published translator of Kriya Yoga Darsanam, host of the Telugu Lessa podcast, creator of the One Moment Inward YouTube channel, and a featured voice in the ElevenLabs Voice Library.",
     accentClass: "border-[#c07a2e]",
     icon: "sparkles",
     placeholderLabel: "Current media milestone",
@@ -155,8 +155,8 @@ export const mediaCards: MediaCard[] = [
   {
     id: "youtube",
     platform: "YouTube",
-    description: "Watch conversations, clips, and behind-the-scenes stories.",
-    href: "https://youtube.com/@sudhamayam?si=IhQWkDIrhwcWyMNJ",
+    description: "One Moment Inward — Telugu reflections on the Ramayana and the inner life.",
+    href: "https://www.youtube.com/channel/UCqfXFojO-edh-vqAzhLT-Tg",
     buttonLabel: "Watch",
     gradientClass: "from-[#8f3f2f] to-[#c0664f]",
   },
@@ -179,7 +179,7 @@ export const socialLinks: SocialLink[] = [
   {
     id: "youtube",
     label: "YouTube",
-    href: "https://youtube.com/@sudhamayam?si=IhQWkDIrhwcWyMNJ",
+    href: "https://www.youtube.com/channel/UCqfXFojO-edh-vqAzhLT-Tg",
   },
   {
     id: "instagram",
@@ -403,3 +403,29 @@ export function formatDurationMinutes(minutes: number): string {
 
   return `${hours} hr ${remainingMinutes} min`;
 }
+
+// ── Creator channels (update the numbers by hand now and then) ──────────────
+export const youtubeChannel = {
+  name: "One Moment Inward",
+  channelId: "UCqfXFojO-edh-vqAzhLT-Tg",
+  url: "https://www.youtube.com/channel/UCqfXFojO-edh-vqAzhLT-Tg",
+  // "UU" + channelId without its "UC" = the channel's uploads playlist
+  uploadsEmbed: "https://www.youtube.com/embed/videoseries?list=UUqfXFojO-edh-vqAzhLT-Tg",
+  subscribersLabel: "800+",
+  tagline: "Telugu reflections on the Ramayana, devotion and the inner life.",
+};
+
+export const elevenLabsVoice = {
+  name: "Sudha-Devarakonda",
+  voiceId: "AfGQOwNTk8JotVVaad3o",
+  url: "https://elevenlabs.io/app/voice-library?search=Sudha-Devarakonda",
+  previewUrl:
+    "https://storage.googleapis.com/eleven-public-prod/database/workspace/597421ec4c7c452f97e3950e866b3b1a/voices/AfGQOwNTk8JotVVaad3o/58c644f5-53d9-4017-8a04-90b80613037e.mp3",
+  description:
+    "A warm, calm Telugu voice — suited to story narration, spiritual teachings and educational lectures.",
+};
+
+export const podcastStats = {
+  name: "Telugu Lessa",
+  playsLabel: "17k+",
+};

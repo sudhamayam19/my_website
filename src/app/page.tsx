@@ -4,6 +4,7 @@ import { NewsletterForm } from "@/components/NewsletterForm";
 import { PlatformIcon } from "@/components/PlatformIcon";
 import { CareerTimeline } from "@/components/CareerTimeline";
 import { ChangeMakerSpotlight } from "@/components/ChangeMakerSpotlight";
+import { CreatorHighlights } from "@/components/CreatorHighlights";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { getFeaturedPodcastEpisodes, getFeaturedPosts, getChangeMakers } from "@/lib/content-store";
@@ -12,6 +13,8 @@ import {
   formatDisplayDate,
   formatDurationMinutes,
   mediaCards,
+  podcastStats,
+  youtubeChannel,
 } from "@/lib/site-data";
 
 export default async function HomePage() {
@@ -46,20 +49,35 @@ export default async function HomePage() {
 
                 {/* Info */}
                 <div className="flex-1 text-center md:text-left">
-                  <p className="editorial-hero-tag">RJ · Translator · Voice Artist · Podcaster</p>
+                  <p className="editorial-hero-tag">RJ · Translator · Voice Artist · Podcaster · YouTuber</p>
                   <h1 className="display-font mt-4 text-5xl font-bold leading-tight text-[#1d2d3c] sm:text-6xl">
                     Sudha Devarakonda
                   </h1>
                   <p className="mt-5 max-w-2xl text-lg leading-relaxed text-[#4f5f69]">
-                    Discover original writing, podcast episodes, reflections on voice and translation,
-                    and thoughtful stories from Sudha Devarakonda&apos;s work across audio and language.
+                    Two decades behind the microphone — now telling stories on the <em>Telugu Lessa</em> podcast,
+                    sharing Telugu reflections on YouTube, and lending her voice to creators worldwide.
                   </p>
+                  <ul className="mt-6 flex flex-wrap justify-center gap-2 md:justify-start">
+                    {[
+                      `${podcastStats.playsLabel} podcast plays`,
+                      `${youtubeChannel.subscribersLabel} YouTube subscribers`,
+                      "Translator, Kriya Yoga Darsanam",
+                      "Voice in the ElevenLabs library",
+                    ].map((item) => (
+                      <li key={item} className="rounded-full border border-[#d8c8b0] bg-[#fffaf3] px-3 py-1 text-xs font-semibold text-[#2a4a53]">
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
                   <div className="mt-8 flex flex-wrap justify-center gap-3 md:justify-start">
                     <Link href="/blog" className="editorial-btn-primary">
                       Read the blog
                     </Link>
                     <Link href="/podcasts" className="editorial-btn-secondary">
                       Listen to podcasts
+                    </Link>
+                    <Link href="/watch" className="editorial-btn-secondary">
+                      Watch on YouTube
                     </Link>
                     {showAdminAccess && (
                       <Link href="/admin" className="editorial-btn-secondary">
@@ -72,6 +90,9 @@ export default async function HomePage() {
             </div>
           </div>
         </section>
+
+        {/* ── YouTube + ElevenLabs ── */}
+        <CreatorHighlights />
 
         {/* ── Change Makers ── */}
         <ChangeMakerSpotlight items={changeMakers} />
