@@ -2,12 +2,12 @@ import { getPodcastEpisodes } from "@/lib/content-store";
 import { NextResponse } from "next/server";
 
 const SITE = "https://sudhamayam.vercel.app";
-const SHOW_TITLE = "Sudha Devarakonda Podcast";
+const SHOW_TITLE = "Telugu Lessa";
 const SHOW_DESCRIPTION =
-  "Conversations on spirituality, wellness, and conscious living by Sudha Devarakonda — covering Vedic wisdom, yoga, meditation, and life's deeper questions.";
+  "Telugu Lessa — a Telugu podcast by Sudha Devarakonda: stories, ideas and everyday questions.";
 const SHOW_AUTHOR = "Sudha Devarakonda";
 const SHOW_EMAIL = "sudha@sudhamayam.vercel.app";
-const SHOW_LANGUAGE = "en-in";
+const SHOW_LANGUAGE = "te";
 const SHOW_CATEGORY = "Society &amp; Culture";
 const SHOW_IMAGE = `${SITE}/og-image.jpg`;
 

@@ -5,9 +5,11 @@ import { NewsletterForm } from "@/components/NewsletterForm";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { getPodcastEpisodes } from "@/lib/content-store";
-import { formatDisplayDate, formatDurationMinutes } from "@/lib/site-data";
+import { formatDisplayDate, formatDurationMinutes, podcastStats } from "@/lib/site-data";
 
 export const metadata: Metadata = {
+  title: "Telugu Lessa — Podcast | Sudha Devarakonda",
+  description: "Telugu Lessa, a Telugu podcast by Sudha Devarakonda: stories, ideas and everyday questions.",
   alternates: {
     types: {
       "application/rss+xml": "/api/podcast/feed.xml",
@@ -29,14 +31,23 @@ export default async function PodcastsPage() {
             <div className="flex flex-wrap items-start justify-between gap-4">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#2a6670]">
-                  Podcast Archive
+                  Podcast
                 </p>
                 <h1 className="display-font mt-3 text-5xl font-bold text-[#1f2d39] sm:text-6xl">
-                  Podcasts
+                  {podcastStats.name}
                 </h1>
                 <p className="mt-4 max-w-3xl text-[#4f5f69]">
-                  Listen to original conversations, reflections, and audio stories published for listeners who enjoy thoughtful long-form content.
+                  Telugu stories, ideas and everyday questions — {podcastStats.playsLabel} plays and counting.
+                  Listen right here, or follow the show on Spotify.
                 </p>
+                <a
+                  href={podcastStats.spotifyUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-5 inline-flex rounded-full bg-[#1db954] px-5 py-2.5 text-sm font-bold text-white transition hover:bg-[#17a34a]"
+                >
+                  Follow on Spotify
+                </a>
               </div>
               <div className="flex shrink-0 flex-col gap-2 sm:items-end">
                 <a

@@ -88,7 +88,7 @@ export interface SocialLink {
 }
 
 export const SITE_NAME = "Sudha Devarakonda";
-export const SITE_TAGLINE = "RJ | Translator | Voice Artist";
+export const SITE_TAGLINE = "RJ | Translator | Podcaster | Voice Artist";
 
 export const timelineEvents: TimelineEvent[] = [
   {
@@ -428,4 +428,5 @@ export const elevenLabsVoice = {
 export const podcastStats = {
   name: "Telugu Lessa",
   playsLabel: "17k+",
+  spotifyUrl: "https://open.spotify.com/show/2aZL5tQATcdx7xCypHXJrI",
 };

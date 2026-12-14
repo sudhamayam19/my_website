@@ -8,6 +8,9 @@ const baseFooterNav = [
   { label: "About", href: "/about" },
   { label: "Blog", href: "/blog" },
   { label: "Podcasts", href: "/podcasts" },
+  { label: "Watch", href: "/watch" },
+  { label: "Books", href: "/books" },
+  { label: "Discussions", href: "/discussions" },
   { label: "Contact", href: "/contact" },
   { label: "Privacy Policy", href: "/privacy-policy" },
 ];
@@ -32,7 +35,7 @@ export async function SiteFooter() {
           <h4 className="text-xs font-semibold uppercase tracking-[0.2em] text-[#f0dfc5]">
             Quick Links
           </h4>
-          <ul className="mt-3 space-y-2">
+          <ul className="mt-3 grid grid-cols-2 gap-x-6 gap-y-2">
             {footerNav.map((item) => (
               <li key={item.href}>
                 <Link
@@ -69,7 +72,7 @@ export async function SiteFooter() {
       </div>
 
       <div className="mx-auto mt-8 w-full max-w-7xl border-t border-[#3b4b57] pt-6 text-sm text-[#b7ab9e]">
-        <p>{new Date().getFullYear()} {SITE_NAME}. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} {SITE_NAME}. All rights reserved.</p>
       </div>
     </footer>
   );
